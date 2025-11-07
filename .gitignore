@@ -1,0 +1,45 @@
+# ------------------------------
+# PYTHON FILES & CACHES
+# ------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ------------------------------
+# VIRTUAL ENVIRONMENT
+# ------------------------------
+venv/
+env/
+.venv/
+.ipynb_checkpoints/
+.vscode/
+*.sqlite
+*.db
+
+# ------------------------------
+# CREDENTIALS & CONFIG FILES
+# ------------------------------
+# Do not upload Google credentials or API keys
+creds/
+*.json
+*.key
+*.env
+
+# ------------------------------
+# DATA FILES (Raw & Processed)
+# ------------------------------
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.xls
+
+# ------------------------------
+# SYSTEM FILES
+# ------------------------------
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
